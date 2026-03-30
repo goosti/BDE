@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDE Éclat — Contact</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="./assets/js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="index.html" class="navbar-brand">BDE <span>Éclat</span></a>
+        <button class="nav-toggle">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="equipe.html">Notre équipe</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- En-tête -->
+    <section class="hero hero--xs">
+        <img src="./assets/images/contact-us.jpeg"
+            alt="Boule de papier jaune">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Contactez-nous</h1>
+            <p>Une question, une suggestion, une envie de s'impliquer ? Écrivez-nous !</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Formulaire de contact -->
+                <div>
+                    <h2 class="section-title form-section-title">Envoyer un message</h2>
+                    <p class="form-hint">Les champs en rouge sont
+                        obligatoires.</p>
+                    <form class="contact-form" onsubmit="return false;" action="">
+                        Nom<input type="text" class="required-field" placeholder="Votre nom complet" name="nom">
+                        Email<input type="email" class="required-field" placeholder="Votre adresse e-mail" name="email">
+                        Téléphone (facultatif)<input type="tel" placeholder="Votre numéro de téléphone (facultatif)" name="telephone">
+                        <label for="sujet">Sujet :</label>
+                        <select id="sujet" name="sujet">
+                            <option value="" disabled selected>-- Choisissez un sujet --</option>
+                            <option value="info">Demande d'information</option>
+                            <option value="evenement">Question sur un événement</option>
+                            <option value="adhesion">Adhésion au BDE</option>
+                            <option value="partenariat">Proposition de partenariat</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                        Message<textarea class="required-field" placeholder="Votre message" name="message" rows="6"></textarea>
+                        <div class="btn-submit">Envoyer le message</div>
+
+                    </form>
+                </div>
+
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <h2 class="contact-info-title">Nos coordonnées</h2>
+
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        Bâtiment Vie Étudiante, Bureau 12<br>
+                        Université de Lumière<br>
+                        13000 Lumière-sur-Mer
+                    </p>
+                    <br>
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        contact@bde-eclat.fr
+                    </p>
+                    <br>
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        04 91 00 12 34
+                    </p>
+                    <br>
+                    <p>
+                        <i class="fas fa-clock"></i>
+                        Permanences : Lundi, Mercredi et Vendredi<br>
+                        de 12h à 14h pendant les semaines de cours
+                    </p>
+                    <br>
+
+                    <!-- Réseaux sociaux -->
+                    <div class="social-links">
+                        <a href="intagram.com">Instagram <i class="fab fa-instagram"></i></a>
+                        <a href="facebook.com">Facebook <i class="fab fa-facebook"></i></a>
+                        <a href="twitter.com">Twitter <i class="fab fa-twitter"></i></a>
+                        <a href="linkedin.com">LinkedIn <i class="fab fa-linkedin"></i></a>
+                    </div>
+
+                    <!-- Carte -->
+                    <div class="map-wrap">
+                        <iframe
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=5.36%2C43.29%2C5.40%2C43.31&layer=mapnik"
+                            allowfullscreen loading="lazy" title="Où nous trouver"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ rapide -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title text-center">Questions fréquentes</h2>
+            <p class="section-subtitle text-center">Avant de nous écrire, vérifiez si votre réponse est ici</p>
+
+            <div class="faq-list">
+
+                <div class="faq-item">
+                    <h3>Comment adhérer au BDE ?</h3>
+                    <p>L'adhésion est ouverte à tous les étudiants de l'Université
+                        de Lumière. Rendez-vous au bureau pendant les permanences avec votre carte étudiante et 5 € en
+                        espèces.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Comment s'inscrire à un événement ?</h3>
+                    <p>Chaque événement dispose d'un formulaire d'inscription
+                        disponible sur notre page Événements. Certains événements nécessitent un paiement à l'avance via
+                        HelloAsso.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Puis-je proposer un événement ?</h3>
+                    <p>Oui ! Tout membre adhérent peut soumettre une idée
+                        d'événement. Utilisez ce formulaire de contact en sélectionnant "Autre" comme sujet, ou venez
+                        nous voir directement.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p><i class="fas fa-heart"></i> BDE Éclat — Université de Lumière © 2025. Tous droits réservés.</p>
+        <p class="footer-sub"><a href="contact.html">Nous contacter</a></p>
+    </footer>
+
+</body>
+
+</html>

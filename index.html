@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDE Éclat — Accueil</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="./assets/js/script.js" defer></script>
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <a href="index.html" class="navbar-brand">BDE <span>Éclat</span></a>
+        <button class="nav-toggle">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="equipe.html">Notre équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+<main>
+    <!-- Section Hero -->
+    <section class="hero">
+        <img src="./assets/images/hero.jpeg" alt="Image d'un évènement">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Bienvenue au BDE Éclat</h1>
+            <p>L'association étudiante qui anime la vie du campus de l'Université de Lumière depuis 2012.</p>
+            <div class="btn-hero" onclick="window.location='evenements.html'">Découvrir nos événements</div>
+        </div>
+    </section>
+
+    <!-- Section Actualités -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Nos dernières actualités</h2>
+            <p class="section-subtitle">Restez informé de tout ce qui se passe sur le campus</p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="./assets/images/card1.jpeg" alt="Regroupement de personnes">
+                    <div class="card-body">
+                        <h3>Soirée de rentrée 2025</h3>
+                        <p>La soirée de rentrée du BDE Éclat a réuni plus de 400 étudiants au Dock des Suds pour une
+                            nuit inoubliable.</p>
+                        <a href="evenements.html">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/images/card2.jpeg" alt="Plusieurs personnes qui se tiennent">
+                    <div class="card-body">
+                        <h3>Tournoi inter-associations</h3>
+                        <p>Le BDE Éclat organise son grand tournoi sportif inter-associations. Football, basket,
+                            ping-pong : inscrivez votre équipe avant le 10 mars !</p>
+                        <a href="evenements.html">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./assets/images/card3.jpeg" alt="Openspace">
+                    <div class="card-body">
+                        <h3>Atelier bien-être & réussite</h3>
+                        <p>Gérer le stress des examens, organiser son temps, prendre soin de soi : rejoignez notre
+                            atelier gratuit ouvert à tous les étudiants du campus.</p>
+                        <a href="evenements.html">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chiffres clés -->
+    <div class="stats">
+        <div class="stat-item">
+            <strong>1 200</strong>
+            <span>Membres actifs</span>
+        </div>
+        <div class="stat-item">
+            <strong>48</strong>
+            <span>Événements par an</span>
+        </div>
+        <div class="stat-item">
+            <strong>12</strong>
+            <span>Années d'existence</span>
+        </div>
+        <div class="stat-item">
+            <strong>6</strong>
+            <span>Partenaires locaux</span>
+        </div>
+    </div>
+
+    <!-- Section À propos -->
+    <section class="section section-alt">
+        <div class="container about-grid">
+            <div>
+                <h2 class="section-title">Qui sommes-nous ?</h2>
+                <p class="section-subtitle">Une équipe passionnée à votre service</p>
+                <p>
+                    Le Bureau Des Étudiants Éclat est l'association officielle de l'Université de Lumière. Notre mission
+                    : créer du lien, favoriser l'entraide et organiser une vie étudiante riche et épanouissante.
+                    Nous croyons que la vie universitaire ne se limite pas aux amphithéâtres. C'est pourquoi nous
+                    proposons chaque semaine des activités culturelles, sportives et solidaires ouvertes à tous.
+                </p>
+                <a href="equipe.html" class="link-accent">Rencontrer l'équipe <i class="fas fa-users"></i></a>
+            </div>
+            <div>
+                <img src="./assets/images/about.jpeg" class="rounded-img" alt="Notre équipe">
+            </div>
+        </div>
+    </section>
+</main>
+    <div class="site-footer">
+        <p><i class="fas fa-heart"></i> BDE Éclat — Université de Lumière © 2025. Tous droits réservés.</p>
+        <p class="footer-sub"><a href="contact.html">Nous contacter</a></p>
+    </div>
+
+</body>
+
+</html>
